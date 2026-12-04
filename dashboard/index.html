@@ -30,7 +30,7 @@ a{color:var(--vio)}
 </style></head><body>
 <header>
   <h1>옷세권 (가칭) · 실무 대시보드</h1>
-  <p>근처 보세 옷가게 옷을 1시간 안에 배달하는 앱 · 2026-12-04 기준</p>
+  <p>근처 보세 옷가게 옷을 1시간 안에 배달하는 앱 · 2026-12-04 기준 · 데모 앱 D1~D3 완료</p>
   <span class="goal">지금 목표: 대표님께 "이게 된다"를 눈으로 보여줄 데모 앱</span>
 </header>
 <main>
@@ -39,6 +39,7 @@ a{color:var(--vio)}
   <h2>바로가기</h2>
   <a href="../">📱 앱 눌러보기 (웹 주소)</a>
   <a href="../review/">🖼 화면 리뷰판 (화면별 + 문구)</a>
+  <a href="https://github.com/chadpark-source/baekui-minjok/blob/main/docs/대표님_시연순서.md">🎬 대표님 시연 순서 (1장)</a>
   <a href="https://github.com/chadpark-source/baekui-minjok/blob/main/docs/05_전체로드맵.md">🗺 전체 로드맵</a>
   <a href="https://github.com/chadpark-source/baekui-minjok/blob/main/docs/기획/기능명세_v1.md">📋 기능 명세서</a>
   <a href="https://github.com/chadpark-source/baekui-minjok/blob/main/docs/사업운영/T-009_영업키트.md">🚶 영업 키트</a>
@@ -49,7 +50,7 @@ a{color:var(--vio)}
   <h2>어디까지 왔나</h2>
   <div class="steps">
     <div class="step done"><b>0. 기획·조사</b>분석·원가·상권·이름·기능 명세 ✅</div>
-    <div class="step now"><b>1. 데모 앱 만들기 ← 지금</b>손님 화면 시제품 ✅ / 디자인·사장님 화면·시연 흐름 진행</div>
+    <div class="step now"><b>1. 데모 앱 만들기 ← 지금</b>손님·사장님·관리자 화면 ✅ / 시연 순서 ✅ / 내 리뷰 반영</div>
     <div class="step"><b>2. 대표님 보고</b>데모 시연 + 1장 요약 → 진행 여부 결정</div>
     <div class="step"><b>3. 진짜로 만들기</b>서버·실결제·사장님 웹 (서류·계약 이때)</div>
     <div class="step"><b>4. 파일럿</b>홍대·이대·신촌 → 대구 동성로</div>
@@ -59,7 +60,8 @@ a{color:var(--vio)}
 <section class="card">
   <h2>내가 할 일 (실무자)</h2>
   <ul class="todo">
-    <li><b>화면 리뷰판 보고 고칠 점 말하기</b><br><small>"S03 홈 글자 크게", "S09-4 문구 바꿔" 식으로 번호로</small></li>
+    <li><b>데모를 직접 한 번 돌려보기</b><br><small>시연 순서 1장대로 7분. 노트북 브라우저 권장</small></li>
+    <li><b>화면 리뷰판 보고 고칠 점 말하기</b><br><small>S01~S23 · "S03 홈 글자 크게", "S17-4 문구 바꿔" 식으로 번호로</small></li>
     <li><b>데모에서 꼭 보여줄 장면 고르기</b><br><small>예: 손님 주문 → 사장님 수락 → 배달 단계 → 도착</small></li>
     <li><b>대표님 보고 일정 정하기</b><br><small>날짜만 알려주시면 그 전에 데모 + 1장 요약 준비</small></li>
     <li><b>(선택) 동성로 매장 2~3곳 가볍게 물어보기</b><br><small>"이런 앱 있으면 쓰실래요?" 한마디면 보고 근거가 돼요</small></li>
@@ -84,10 +86,10 @@ a{color:var(--vio)}
   <table>
     <tr><th>순서</th><th>내용</th><th>상태</th></tr>
     <tr><td>D0</td><td>손님 화면 시제품 (홈·찾기·상세·장바구니·결제·주문추적)</td><td>✅</td></tr>
-    <tr><td>D1</td><td>디자인 입히기 (색·글꼴) + 옷 사진 느낌 살리기</td><td>⬜</td></tr>
-    <tr><td>D2</td><td>사장님 모드: 상품 올리기, 새 주문 알림·수락 → 손님 화면 단계가 실제로 바뀜</td><td>⬜</td></tr>
-    <tr><td>D3</td><td>관리자 모드(간단): 들어온 주문 보기, 배달 호출 버튼</td><td>⬜</td></tr>
-    <tr><td>D4</td><td>대표님 시연 시나리오 + 웹 주소 갱신 + 화면 리뷰판 다시 찍기</td><td>⬜</td></tr>
+    <tr><td>D1</td><td>디자인 입히기 (색·글꼴) + 새로고침해도 남는 데모 저장</td><td>✅</td></tr>
+    <tr><td>D2</td><td>사장님 모드: 상품 올리기, 새 주문 알림·수락·거절·포장 완료 → 손님 화면에 바로 반영</td><td>✅</td></tr>
+    <tr><td>D3</td><td>관리자 모드: 전체 주문, 배달 호출 → 출발 → 도착, 취소·환불</td><td>✅</td></tr>
+    <tr><td>D4</td><td>대표님 시연 순서 + 웹 주소 갱신 + 화면 리뷰판 다시 찍기 (23화면)</td><td>✅</td></tr>
   </table>
   <p><small>서버·계정 없이 브라우저 안에 저장하는 방식이라 서류 없이 바로 만들 수 있어요. 진짜 서비스로 갈 때 서버만 바꿔 끼워요.</small></p>
 </section>
